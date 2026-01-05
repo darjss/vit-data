@@ -1,0 +1,159 @@
+{
+  "productReviewProcess": {
+    "description": "Complete workflow for reviewing and updating product data",
+    "states": {
+      "ok": {
+        "description": "Product is in normal state, no review needed",
+        "transitions": ["marked-wrong"]
+      },
+      "marked-wrong": {
+        "description": "User marked product as having incorrect data",
+        "transitions": ["processing"],
+        "action": "POST /api/products/:slug/mark-wrong"
+      },
+      "processing": {
+        "description": "Currently scraping and processing new product data from selected URL",
+        "transitions": ["pending-review", "marked-wrong"],
+        "action": "POST /api/products/:slug/select (sets status to processing)"
+      },
+      "pending-review": {
+        "description": "New product data is ready, waiting for user confirmation or rejection",
+        "transitions": ["ok", "marked-wrong"],
+        "confirmAction": "POST /api/products/:slug/confirm",
+        "rejectAction": "POST /api/products/:slug/reject"
+      }
+    },
+    "dataStructure": {
+      "productReviewStatus": {
+        "slug": "string - unique product identifier",
+        "status": "string - one of: 'ok', 'marked-wrong', 'processing', 'pending-review'",
+        "searchResults": "SearchResult[] - optional, results from Amazon search",
+        "selectedUrl": "string - optional, the URL selected for re-processing",
+        "oldData": "TranslatedProduct - optional, previous product data for comparison",
+        "newData": "TranslatedProduct - optional, newly scraped/processed product data"
+      },
+      "SearchResult": {
+        "title": "string - search result title",
+        "url": "string - product URL",
+        "description": "string - optional, search result description"
+      },
+      "TranslatedProduct": {
+        "name": "string",
+        "price": "number",
+        "amount": "string",
+        "images": "string[]",
+        "potency": "string",
+        "benefits": "string",
+        "how_to_use": "string",
+        "servingSize": "string",
+        "description": "string",
+        "ingredients": "string[]",
+        "weightGrams": "number",
+        "url": "string",
+        "brand": "string - optional",
+        "slug": "string - optional"
+      }
+    },
+    "workflow": {
+      "step1": {
+        "name": "Mark Product Wrong",
+        "trigger": "User clicks 'mark wrong' button on product card",
+        "endpoint": "POST /api/products/:slug/mark-wrong",
+        "statusChange": "ok -> marked-wrong",
+        "response": "{ success: true, slug: string, status: 'marked-wrong' }"
+      },
+      "step2": {
+        "name": "Search for Product",
+        "trigger": "User enters search query",
+        "endpoint": "GET /api/search?q=query",
+        "details": "Searches Amazon using Firecrawl API, returns top 3 Amazon results",
+        "response": "{ results: SearchResult[] }"
+      },
+      "step3": {
+        "name": "Select Search Result",
+        "trigger": "User clicks on a search result",
+        "endpoint": "POST /api/products/:slug/select",
+        "request": "{ url: string }",
+        "statusChange": "marked-wrong -> processing",
+        "backgroundProcess": "Triggers background product re-processing",
+        "response": "{ success: true, slug: string, status: 'processing', message: string }"
+      },
+      "step3_background": {
+        "name": "Background Processing",
+        "function": "processProductInBackground()",
+        "substeps": [
+          {
+            "name": "Scrape Images",
+            "tool": "Playwright chromium browser",
+            "action": "Extract carousel images from Amazon product page"
+          },
+          {
+            "name": "Upload Images to CDN",
+            "endpoint": "POST https://api.vitstore.dev/upload",
+            "details": "Uploads up to 10 images, gets thumbnail for primary image"
+          },
+          {
+            "name": "Create New Product Data",
+            "action": "Create TranslatedProduct with new URL and images",
+            "statusChange": "processing -> pending-review"
+          }
+        ]
+      },
+      "step4_confirm": {
+        "name": "Confirm Changes",
+        "trigger": "User clicks 'confirm' button on review modal",
+        "endpoint": "POST /api/products/:slug/confirm",
+        "action": "Writes newData to products-translated-final-final.json",
+        "statusChange": "pending-review -> ok",
+        "response": "{ success: true, message: string }"
+      },
+      "step4_reject": {
+        "name": "Reject Changes",
+        "trigger": "User clicks 'reject' button on review modal",
+        "endpoint": "POST /api/products/:slug/reject",
+        "statusChange": "pending-review -> ok",
+        "response": "{ success: true, message: string }"
+      }
+    },
+    "apiEndpoints": [
+      {
+        "method": "GET",
+        "path": "/api/products",
+        "description": "Get all products with review status",
+        "response": "TranslatedProduct[] with added fields: index, reviewStatus"
+      },
+      {
+        "method": "GET",
+        "path": "/api/products/:slug",
+        "description": "Get single product with review details",
+        "response": "TranslatedProduct with: originalName, reviewStatus, searchResults, newData"
+      },
+      {
+        "method": "POST",
+        "path": "/api/products/:slug/mark-wrong",
+        "description": "Mark a product as having incorrect data"
+      },
+      {
+        "method": "GET",
+        "path": "/api/search?q=query",
+        "description": "Search Amazon for a product"
+      },
+      {
+        "method": "POST",
+        "path": "/api/products/:slug/select",
+        "description": "Select a search result and start re-processing",
+        "request": "{ url: string }"
+      },
+      {
+        "method": "POST",
+        "path": "/api/products/:slug/confirm",
+        "description": "Confirm and save new product data"
+      },
+      {
+        "method": "POST",
+        "path": "/api/products/:slug/reject",
+        "description": "Reject changes and revert to original data"
+      }
+    ]
+  }
+}

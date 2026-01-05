@@ -1,0 +1,157 @@
+{
+  "naturebell-evening-primrose-oil-with-black-cohosh": {
+    "status": "marked-wrong"
+  },
+  "micro-ingredients-organic-black-seed-oil-16-fl-oz": {
+    "status": "pending-review",
+    "oldData": {
+      "name": "Micro Ingredients Organic Black Seed Oil, 16 fl oz",
+      "price": 140000,
+      "amount": "16 fl oz",
+      "images": [
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/MieD7ZC08E62LPU6hSUI0.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/MieD7ZC08E62LPU6hSUI0-thumbnail.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/-Hg_w7UJjIoPp-WAaROa3.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/2Xyu9C4Fdhdv4ahZnNSP3.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/T_TnwfeK8wMikixcpLyxw.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/tds-E3t9YmDv0ryuv34uB.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/mqutV2wCVzqxp08yYOjhr.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/53ONT0Z8mAC8agoh-CW-B.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/WUU1Bpo-S9ZGPsZvQYHxy.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/DQvczDvfZZA_gmWZa2som.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/nSRElg0wcrH7uXqtehJcV.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/CpTIBeWYSNFsIBUA43cV6.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/8XcosaGxj0JNjZ2nj_INe.webp",
+        "https://cdn.darjs.dev/products/micro-ingredients-organic-black-seed-oil-16-fl-oz/5EBzGxKIyQGD11wKwxxDm.webp"
+      ],
+      "potency": "Thymoquinone (TQ), антиоксидант болон омега 3 6 9 чухал тосны хүчлийн байгалийн эх үүсвэр. Нэг тун нь 5g органик хар кумин үрийн тос агуулна.",
+      "benefits": "Дархлаа, үе мөч, үс, арьсны эрүүл мэндийг дэмжинэ. Хоол боловсруулах тогтолцоо болон зүрх судасны системийг дэмжинэ. Үрэвслийн эсрэг үйлчилгээтэй. Үсний хуйхыг сэргээж, үсийг бэхжүүлэн, эрүүл толигор болгоно.",
+      "how_to_use": "Хоол хийх эсвэл түрхэж хэрэглэхэд тохиромжтой. Нэг тун нь 5g. Жор болон дэлгэрэнгүй зааврыг бүтээгдэхүүний шошгоноос харна уу.",
+      "servingSize": "5g",
+      "description": "USDA органик гэрчилгээтэй, жинхэнэ хүйтэн шахуургатай Nigella Sativa үрнээс гаргаж авсан цэвэр, өндөр агууламжтай тос. Веган бүтээгдэхүүн. Thymoquinone (TQ), антиоксидант болон омега 3 6 9 чухал тосны хүчлийн байгалийн эх үүсвэр. Дээд зэргийн GMO-гүй хар кумин үрийн нэмэлт бүтээгдэхүүн. Шар буурцаг, сүү, цавуулаг, улаан буудай, өндөг, загас болон хясаагүй. Аюулгүй байдал, цэвэр байдал, үр нөлөөг баталгаажуулахын тулд гуравдагч этгээдийн лабораторийн шинжилгээнд хамрагдсан.",
+      "ingredients": [
+        "Органик хар кумин үрийн тос (Nigella Sativa-гаас)"
+      ],
+      "weightGrams": 473,
+      "url": "https://www.amazon.com/Organic-Pressed-Nigella-Thymoquinone-Natural/dp/B0CVR6MX33",
+      "brand": "Microingredients",
+      "slug": "micro-ingredients-organic-black-seed-oil-16-fl-oz"
+    },
+    "newData": {
+      "name": "Micro Ingredients Organic Black Seed Oil, 16 fl oz",
+      "price": 140000,
+      "amount": "16 fl oz",
+      "images": [
+        "https://m.media-amazon.com/images/I/712a1nAWRHL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81cVa34X1PL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/717bBuUqLrL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71VSOoelfIL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61iu9qIwFHL._AC_SL1200_.jpg",
+        "https://m.media-amazon.com/images/I/71uoGGa7rHL._AC_SL1500_.jpg"
+      ],
+      "potency": "Thymoquinone (TQ), антиоксидант болон омега 3 6 9 чухал тосны хүчлийн байгалийн эх үүсвэр. Нэг тун нь 5g органик хар кумин үрийн тос агуулна.",
+      "benefits": "Дархлаа, үе мөч, үс, арьсны эрүүл мэндийг дэмжинэ. Хоол боловсруулах тогтолцоо болон зүрх судасны системийг дэмжинэ. Үрэвслийн эсрэг үйлчилгээтэй. Үсний хуйхыг сэргээж, үсийг бэхжүүлэн, эрүүл толигор болгоно.",
+      "how_to_use": "Хоол хийх эсвэл түрхэж хэрэглэхэд тохиромжтой. Нэг тун нь 5g. Жор болон дэлгэрэнгүй зааврыг бүтээгдэхүүний шошгоноос харна уу.",
+      "servingSize": "5g",
+      "description": "USDA органик гэрчилгээтэй, жинхэнэ хүйтэн шахуургатай Nigella Sativa үрнээс гаргаж авсан цэвэр, өндөр агууламжтай тос. Веган бүтээгдэхүүн. Thymoquinone (TQ), антиоксидант болон омега 3 6 9 чухал тосны хүчлийн байгалийн эх үүсвэр. Дээд зэргийн GMO-гүй хар кумин үрийн нэмэлт бүтээгдэхүүн. Шар буурцаг, сүү, цавуулаг, улаан буудай, өндөг, загас болон хясаагүй. Аюулгүй байдал, цэвэр байдал, үр нөлөөг баталгаажуулахын тулд гуравдагч этгээдийн лабораторийн шинжилгээнд хамрагдсан.",
+      "ingredients": [
+        "Органик хар кумин үрийн тос (Nigella Sativa-гаас)"
+      ],
+      "weightGrams": 473,
+      "url": "https://www.amazon.com/Black-seed-Oil-of-Oregano/dp/B0F3G35G6W",
+      "brand": "Microingredients",
+      "slug": "micro-ingredients-organic-black-seed-oil-16-fl-oz"
+    },
+    "selectedUrl": "https://www.amazon.com/Black-seed-Oil-of-Oregano/dp/B0F3G35G6W"
+  },
+  "trueseamoss-sea-moss-gummies-with-elderberry-burdock-root-bladderwrack": {
+    "status": "marked-wrong"
+  },
+  "horbach-mullein-leaf-extract-drops": {
+    "status": "marked-wrong"
+  },
+  "irish-sea-moss-gummies-3000mg": {
+    "status": "marked-wrong"
+  },
+  "stay-alive-ursolic-acid-supplement-for-men-women": {
+    "status": "marked-wrong"
+  },
+  "megafood-thyroid-strength-mineral-supplement": {
+    "status": "marked-wrong"
+  },
+  "transformhq-melatonin-5mg-180-gummies-strawberry-flavored-gluten-free-non-gmo": {
+    "status": "marked-wrong"
+  },
+  "thorne-l-glutamine-amino-acid-supplement-for-gi-health-and-immune-function-promotes-post-exercise-muscle-cell-repair-90-servings": {
+    "status": "pending-review",
+    "oldData": {
+      "name": "THORNE - L-Glutamine - Amino Acid Supplement for GI Health and Immune Function - Promotes Post-Exercise Muscle Cell Repair* - 90 Servings",
+      "price": 70000,
+      "amount": "90 Servings",
+      "images": [
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/2NnYeGFQwf9MKSp5LcBsw.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/2NnYeGFQwf9MKSp5LcBsw-thumbnail.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/5divEV8EkG-kTxW1AZiqn.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/LBMzDEaOdsUDWc74fAETG.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/j4NYPdofZM63q-CsvWA8t.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/TAzfb9MOxSFy81AX6YCjl.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/ngbKJBk1fddvKxsFNU5hE.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/spVTKNNIjeW0T4B4Wxsen.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/TxMwua8EoecoUv-1mqjuM.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/X_SUasTrSYSL-eQWISyjO.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/dSrY7zT27kJyQTddQkIHe.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/g-49zb5dE6feF6nPIlvwM.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/ZQLOdRJd-dVGAziecW0PO.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/ipCd_yjXUP2OwuRlPDOUC.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/Gsu8h6Oha5JPZhN_Ku3Si.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/2ysHrk6KeUrQewqRZaKd_.webp"
+      ],
+      "potency": "500 mg",
+      "benefits": "Дасгал хөдөлгөөний дараах булчингийн эсийн нөхөн сэргээлтийг дэмждэг ба ходоод гэдэсний болон дархлааны системийн эрүүл мэндийг дэмждэг. Гэдэсний эрүүл бүрхүүл болон дархлааны оновчтой үйл ажиллагааг дэмжиж, гэмтэл бэртэл, мэс заслын дараах эдгэрэлт, булчингийн эсийн нөхөн сэргээлтэд тусалдаг. Ходоод, гэдэсний эрүүл бүрхүүлийг хадгалахад тусалдаг, ходоод гэдэсний эрүүл мэндэд ашигтай, гэдэсний нэвчилт болон гэдэсний хаалтны оновчтой үйл ажиллагааг хадгалахад тусалдаг, шарх эдгэрэлтийг дэмждэг.",
+      "how_to_use": "Өдөрт 3 удаа 1 капсулаар эсвэл эрүүл мэндийн мэргэжилтний зөвлөснөөр хэрэглэнэ.",
+      "servingSize": "1 капсул",
+      "description": "L-глутамин нь гэдэсний эрүүл бүрхүүл болон дархлааны оновчтой үйл ажиллагааг дэмждэг амин хүчил бөгөөд гэмтэл бэртэл, мэс заслын дараах эдгэрэлт, булчингийн эсийн нөхөн сэргээлтэд тусалдаг. L-глутамин нь цусанд хамгийн элбэг байдаг амин хүчил бөгөөд ходоод гэдэсний замд өндөр концентрацитай байдаг ба энэ нь глутаминыг хамгийн их хэрэглэгч юм. Эрчимтэй дасгал хөдөлгөөн, хүнсний харшил, гэмтэл, халдвар гэх мэт бие махбодийн янз бүрийн хүчин зүйлс глутамины түвшинг бууруулж болно. Thorne L-Glutamine нь ходоод гэдэсний эрүүл мэнд, дархлааны үйл ажиллагааг дэмжиж, булчингийн эсийн нөхөн сэргээлтэд оролцдог.",
+      "ingredients": [
+        "L-глутамин",
+        "гипромеллоз (целлюлозоос гаралтай) капсул",
+        "цахиурын давхар исэл"
+      ],
+      "weightGrams": 0,
+      "url": "https://www.amazon.com/Thorne-Research-L-Glutamine-Supplement-Function/dp/B0797N816M",
+      "brand": "NOW",
+      "slug": "thorne-l-glutamine-amino-acid-supplement-for-gi-health-and-immune-function-promotes-post-exercise-muscle-cell-repair-90-servings"
+    },
+    "newData": {
+      "name": "THORNE - L-Glutamine - Amino Acid Supplement for GI Health and Immune Function - Promotes Post-Exercise Muscle Cell Repair* - 90 Servings",
+      "price": 70000,
+      "amount": "90 Servings",
+      "images": [
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/mVJNrZBLwXMDTddZFvizF.webp",
+        "https://pub-b7dba2c2817f4a82971b1c3a86e3dafa.r2.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/mVJNrZBLwXMDTddZFvizF-thumbnail.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/1NQHcygy58acCaZGFucz6.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/-o29GuTeLowXj2vfP17HI.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/QH99ahl1Pu9NeKaq8z_Zc.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/3t9PcuYm7-9F1cB6zy-Wy.webp",
+        "https://cdn.darjs.dev/products/thorne---l-glutamine---amino-acid-supplement-for-gi-health-and-immune-function---promotes-post-exercise-muscle-cell-repair---90-servings/ye8k5LS75eWDmrGRVZPYv.webp"
+      ],
+      "potency": "500 mg",
+      "benefits": "Дасгал хөдөлгөөний дараах булчингийн эсийн нөхөн сэргээлтийг дэмждэг ба ходоод гэдэсний болон дархлааны системийн эрүүл мэндийг дэмждэг. Гэдэсний эрүүл бүрхүүл болон дархлааны оновчтой үйл ажиллагааг дэмжиж, гэмтэл бэртэл, мэс заслын дараах эдгэрэлт, булчингийн эсийн нөхөн сэргээлтэд тусалдаг. Ходоод, гэдэсний эрүүл бүрхүүлийг хадгалахад тусалдаг, ходоод гэдэсний эрүүл мэндэд ашигтай, гэдэсний нэвчилт болон гэдэсний хаалтны оновчтой үйл ажиллагааг хадгалахад тусалдаг, шарх эдгэрэлтийг дэмждэг.",
+      "how_to_use": "Өдөрт 3 удаа 1 капсулаар эсвэл эрүүл мэндийн мэргэжилтний зөвлөснөөр хэрэглэнэ.",
+      "servingSize": "1 капсул",
+      "description": "L-глутамин нь гэдэсний эрүүл бүрхүүл болон дархлааны оновчтой үйл ажиллагааг дэмждэг амин хүчил бөгөөд гэмтэл бэртэл, мэс заслын дараах эдгэрэлт, булчингийн эсийн нөхөн сэргээлтэд тусалдаг. L-глутамин нь цусанд хамгийн элбэг байдаг амин хүчил бөгөөд ходоод гэдэсний замд өндөр концентрацитай байдаг ба энэ нь глутаминыг хамгийн их хэрэглэгч юм. Эрчимтэй дасгал хөдөлгөөн, хүнсний харшил, гэмтэл, халдвар гэх мэт бие махбодийн янз бүрийн хүчин зүйлс глутамины түвшинг бууруулж болно. Thorne L-Glutamine нь ходоод гэдэсний эрүүл мэнд, дархлааны үйл ажиллагааг дэмжиж, булчингийн эсийн нөхөн сэргээлтэд оролцдог.",
+      "ingredients": [
+        "L-глутамин",
+        "гипромеллоз (целлюлозоос гаралтай) капсул",
+        "цахиурын давхар исэл"
+      ],
+      "weightGrams": 0,
+      "url": "https://www.amazon.com/NOW-L-Glutamine-500-120-Capsules/dp/B000QVCAKQ",
+      "brand": "NOW",
+      "slug": "thorne-l-glutamine-amino-acid-supplement-for-gi-health-and-immune-function-promotes-post-exercise-muscle-cell-repair-90-servings"
+    },
+    "selectedUrl": "https://www.amazon.com/NOW-L-Glutamine-500-120-Capsules/dp/B000QVCAKQ"
+  },
+  "ecological-formulas-annatto-tocotrienols-125-mg-60-gels": {
+    "status": "marked-wrong"
+  }
+}

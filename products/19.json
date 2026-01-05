@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Nordic Naturals Baby's DHA",
+    "price": 95000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Nordic Naturals Children's DHA",
+    "price": 100000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Nordic Naturals Ultimate Omega Junior",
+    "price": 130000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Nordic Naturals Ultimate Omega Teen",
+    "price": 145000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Carlson Kid's Chewable Iron",
+    "price": 70000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Enfamil D-Vi-Sol Vitamin D Drops Strong Bones",
+    "price": 70000,
+    "brand": "Enfamil"
+  },
+  {
+    "name": "Zhou Organic Black Seed Oil",
+    "price": 100000,
+    "brand": "Zhou"
+  },
+  {
+    "name": "Beworths Elderberry Sea Moss Gummies",
+    "price": 90000,
+    "brand": "Beworths"
+  },
+  {
+    "name": "HerbAMama Mullein Dietary Supplement",
+    "price": 100000,
+    "brand": "HerbAMama"
+  },
+  {
+    "name": "Mary Ruth's Organic Ionic Zinc Liquid Drops",
+    "price": 100000,
+    "brand": "Mary Ruth's"
+  },
+  {
+    "name": "HerbAMama Mullein Dietary Supplement",
+    "price": 100000,
+    "brand": "HerbAMama"
+  },
+  {
+    "name": "Nutricost Bromelain",
+    "price": 95000,
+    "brand": "Nutricost"
+  }
+]

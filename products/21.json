@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Enfamil D-VI-SOL Vitamin D Drops Strong Bones",
+    "price": 70000,
+    "brand": "Enfamil"
+  },
+  {
+    "name": "Carlson Super Daily D3 4,000 IU (100 mcg) Per Drop",
+    "price": 95000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "MicroIngredients Vitamin D3+K2 10,000 IU D3 200 mcg K2-MK7",
+    "price": 70000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "Carlson Kid's Super Daily D3 + K2 25 mcg (1,000 IU) & 22.5 mcg",
+    "price": 120000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Carlson Super Daily D3 + K2 50 mcg (2,000 IU) & 45 mcg",
+    "price": 120000,
+    "brand": "Carlson"
+  }
+]

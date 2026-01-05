@@ -1,0 +1,122 @@
+[
+  {
+    "brand": "NOW",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:22:42.090Z"
+  },
+  {
+    "brand": "NOW Foods",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:22:56.666Z"
+  },
+  {
+    "brand": "Carlson",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:23:01.464Z"
+  },
+  {
+    "brand": "Life Extension",
+    "error": "Failed to download image: 403 Forbidden",
+    "timestamp": "2025-11-16T16:23:17.353Z"
+  },
+  {
+    "brand": "BiOptimizers",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:23:22.588Z"
+  },
+  {
+    "brand": "Nordic Naturals",
+    "error": "Failed to download image: 404 Not Found",
+    "timestamp": "2025-11-16T16:23:24.959Z"
+  },
+  {
+    "brand": "RENUE BY SCIENCE",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:23:43.437Z"
+  },
+  {
+    "brand": "Berrilys",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:23:48.443Z"
+  },
+  {
+    "brand": "NOW",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:26:50.616Z"
+  },
+  {
+    "brand": "NOW",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:27:12.958Z"
+  },
+  {
+    "brand": "NOW",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:27:27.998Z"
+  },
+  {
+    "brand": "NOW",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:28:57.768Z"
+  },
+  {
+    "brand": "NOW Foods",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:29:14.069Z"
+  },
+  {
+    "brand": "Carlson",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:29:18.400Z"
+  },
+  {
+    "brand": "Life Extension",
+    "error": "Failed to download image: 403 Forbidden",
+    "timestamp": "2025-11-16T16:29:32.199Z"
+  },
+  {
+    "brand": "BiOptimizers",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:29:36.780Z"
+  },
+  {
+    "brand": "Nordic Naturals",
+    "error": "Failed to download image: 404 Not Found",
+    "timestamp": "2025-11-16T16:29:38.640Z"
+  },
+  {
+    "brand": "Life Extension",
+    "error": "Failed to download image: 403 Forbidden",
+    "timestamp": "2025-11-16T16:32:22.678Z"
+  },
+  {
+    "brand": "Nordic Naturals",
+    "error": "Failed to download image: 404 Not Found",
+    "timestamp": "2025-11-16T16:32:26.689Z"
+  },
+  {
+    "brand": "Lovebug",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:33:28.664Z"
+  },
+  {
+    "brand": "Sveikata",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:34:22.724Z"
+  },
+  {
+    "brand": "Sveikata",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:41:19.454Z"
+  },
+  {
+    "brand": "Silverpeaks",
+    "error": "Unable to connect. Is the computer able to access the url?",
+    "timestamp": "2025-11-16T16:46:01.229Z"
+  },
+  {
+    "brand": "Sveikata",
+    "error": "API upload failed: 500 Internal Server Error - {\"status\":\"ERROR\",\"message\":\"Failed to upload brand image\"}",
+    "timestamp": "2025-11-16T16:52:30.786Z"
+  }
+]

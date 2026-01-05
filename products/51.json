@@ -1,0 +1,27 @@
+[
+  {
+    "name": "nutricost Vitamin B12 Methylcobalamin 1,000MCG 120 Capsules Dietary Supplement",
+    "price": 65000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "Doctor's Best Fully Active B12 1500 mcg 180 Veggie Caps Dietary Supplement",
+    "price": 85000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "nutricost Vitamin B12 Methylcobalamin 2,000MCG 240 Capsules Dietary Supplement",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "nutricost Vitamin B12 Methylcobalamin 5,000MCG 240 Capsules Dietary Supplement",
+    "price": 120000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "microingredients Vitamin B12 5,000 MCG Methylcobalamin natural strawberry flavor chewable tablet 240 Tablets Dietary Supplement",
+    "price": 130000,
+    "brand": "microingredients"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Mega Vitamin C 3000 Ascorbic Acid",
+    "price": 100000,
+    "brand": "Mega"
+  },
+  {
+    "name": "Liposomal Vitamin C 1000 mg Sugar Free Lemonade",
+    "price": 95000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "Vitamin C Powder Pure Unflavored",
+    "price": 150000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "Pure Vitamin C Powder Immune Support",
+    "price": 100000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "Vitamin C Ascorbic Acid Unflavored",
+    "price": 100000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "Vitamin C Ascorbic Acid Unflavored",
+    "price": 160000,
+    "brand": "Nutricost"
+  }
+]

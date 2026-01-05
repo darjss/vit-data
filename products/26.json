@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Kid's Super Daily D3+K2, 25 mcg (1,000 IU) & 22.5 mcg Liquid Vitamins, 360 Vegetarian Drops",
+    "price": 120000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Kid's Super Daily D3+K2, 50 mcg (2,000 IU) & 45 mcg Liquid Vitamins, 360 Vegetarian Drops",
+    "price": 100000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Super Daily D3, 4,000 IU (100 mcg) Per Drop, 365 Vegetarian Drops",
+    "price": 70000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Kid's Chewable Iron, 15 mg, Superior Absorption, 60 Tablets",
+    "price": 110000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Kid's Chewable Zinc, 5 mg, 160 Tablets",
+    "price": 90000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Kid's Chewable Vitamin C, 250 mg, 1 g of Sugars, 120 Vegetarian Tablets",
+    "price": 85000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "Non-GMO Tocomin SupraBio, Full Spectrum Tocotrienol Complex, 120 Soft Gels",
+    "price": 160000,
+    "brand": "Carlson"
+  }
+]

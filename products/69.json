@@ -1,0 +1,27 @@
+[
+  {
+    "name": "NOW Supplements Methyl Folate 1,000 mcg, Co-Enzyme B Vitamin, Metabolically Active Folate, Superior Bioavailability, 90 Chewables",
+    "price": 80000,
+    "brand": "NOW"
+  },
+  {
+    "name": "LIFE EXTENSION Optimized Folate L-Methylfolate 1700 mcg DFE, 100 Vegetarian Tablets",
+    "price": 80000,
+    "brand": "LIFE EXTENSION"
+  },
+  {
+    "name": "LIFE EXTENSION High Potency Optimized Folate L-Methylfolate 8500 mcg DFE, 30 Vegetarian Tablets",
+    "price": 85000,
+    "brand": "LIFE EXTENSION"
+  },
+  {
+    "name": "microingredients Folic Acid with Coconut Oil, 1,000 mcg, 500 Softgels Dietary Supplement",
+    "price": 100000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients L-methylfolate 5-MTHF 15 mg per serving with B6 & methyl B12 made with coconut oil highly bioavailable, 240 Softgels Dietary Supplement",
+    "price": 150000,
+    "brand": "microingredients"
+  }
+]

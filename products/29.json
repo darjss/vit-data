@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Boswellia Turmeric Dietary Supplement",
+    "price": 105000,
+    "brand": "HERBAMAMA"
+  },
+  {
+    "name": "turmeric curcumin 95 1,000 mg 95% curcuminoids highly bioavailable bee propolis ginger black pepper extract MCT oil fat-soluble vitamin C",
+    "price": 130000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Turmeric Extract Made with 95% Curcuminoids Turmeric Extract 2,000mg 20mg 120 Servings",
+    "price": 130000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "TURMERIC CURCUMIN WITH BIOPERINE 1950 VEGGIE CAPSULES",
+    "price": 135000,
+    "brand": "NATURE'S NUTRITION"
+  },
+  {
+    "name": "DR TOBIAS TURMERIC Curcumin BioPerine Patented Bioavailability Enhancer",
+    "price": 160000,
+    "brand": "DR TOBIAS"
+  },
+  {
+    "name": "MADE WITH ORGANIC TURMERIC CURCUMIN Plus Organic Ginger & BioPerine",
+    "price": 120000,
+    "brand": "naturewise"
+  },
+  {
+    "name": "MADE WITH ORGANIC TURMERIC CURCUMIN Plus Organic Ginger & BioPerine",
+    "price": 180000,
+    "brand": "naturewise"
+  }
+]

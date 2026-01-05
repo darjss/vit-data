@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Nordic Naturals Children's DHA, Strawberry, 4 fl oz",
+    "price": 100000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Nordic Naturals Children's DHA Fish Oil, 8 fl oz",
+    "price": 145000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "MicroIngredients Kids Omega-3 Chewable Softgels, Lemon Flavor, 240 Count",
+    "price": 125000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "Nordic Naturals Baby's DHA, 2 fl oz",
+    "price": 95000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Nordic Naturals Zero Sugar Children's DHA, Gummy Chews, Tropical Punch, 30 Count",
+    "price": 100000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Nordic Naturals Ultimate Omega Junior, 90 Count",
+    "price": 130000,
+    "brand": "Nordic Naturals"
+  },
+  {
+    "name": "Nordic Naturals Ultimate Omega Teen, 60 Count",
+    "price": 145000,
+    "brand": "Nordic Naturals"
+  }
+]

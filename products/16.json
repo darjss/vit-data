@@ -1,0 +1,47 @@
+[
+  {
+    "name": "MicroIngredients Pure Vitamin C, 2,000 mg, Water and Fat Soluble, 240 Vegetarian Capsules",
+    "price": 90000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Liposomal Vitamin C, 2,500 mg, Highly Bioavailable Fat-Soluble Vitamin C, 240 Vegetarian Capsules",
+    "price": 100000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Vitamin D3 + K2 Gummies, 5,000 IU + 100 mcg, Sugar Free, Golden Passion Fruit, 120 Gummies",
+    "price": 110000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Pure Triple Magnesium Complex, Glycinate + Malate + Taurate, 400 mg, Enhanced with Fat-Soluble Vitamin C, 300 Capsules",
+    "price": 130000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Magnesium Citrate, 400 mg, with Vitamin D3 & B6, 240 Capsules",
+    "price": 85000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Multi Vitamins, Two Daily, High Bioavailability, 180 Vegetarian Capsules",
+    "price": 100000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Multi Collagen Complex, For Women, Types I, II, III, V, X, with Biotin, Vitamin C & Hyaluronic Acid, 240 Capsules",
+    "price": 120000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Turmeric Curcumin 95, 1,000 mg, 95% Curcuminoids, Highly Bioavailable, MCT Oil, 120 Vegetarian Capsules",
+    "price": 130000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients KSM-66 Ashwagandha Gummies, Sugar Free, Mango Passion Fruit, 120 Gummies",
+    "price": 115000,
+    "brand": "MicroIngredients"
+  }
+]

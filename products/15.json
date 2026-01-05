@@ -1,0 +1,82 @@
+[
+  {
+    "name": "naturebell Benfotiamine 300 mg + Thiamine 100 mg, 240 Vegetarian Capsules",
+    "price": 110000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "naturebell Vitamin B2 (Riboflavin) 400 mg, 240 Capsules",
+    "price": 110000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "nutricost Niacin Vitamin B3 500 mg, 240 Capsules",
+    "price": 90000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "nutricost Niacinamide Vitamin B3 500 mg, 240 Capsules",
+    "price": 85000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "microingredients Niacinamide (Vitamin B3) Flush-Free 1,000 mg, 400 Capsules",
+    "price": 110000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "nutricost P-5-P (Pyridoxal-5-Phosphate) 50mg, 240 Capsules",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "nutricost P-5-P (Pyridoxal-5-Phosphate) 100mg, 240 Capsules",
+    "price": 115000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "microingredients Biotin 5,000 mcg made with coconut oil, 365 Softgels",
+    "price": 95000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "nutricost Inositol as Myo-Inositol 500mg, 240 Capsules",
+    "price": 100000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "Life Extension High Potency Optimized Folate L-Methylfolate 8500 mcg DFE, 30 Vegetarian Tablets",
+    "price": 85000,
+    "brand": "Life Extension"
+  },
+  {
+    "name": "NOW Foods Methyl Folate 1,000 mcg Co-Enzyme B Vitamin, 90 Tablets",
+    "price": 80000,
+    "brand": "NOW Foods"
+  },
+  {
+    "name": "microingredients Folic Acid with Coconut Oil 1,000 mcg, 500 Softgels",
+    "price": 100000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "NOW Foods Choline & Inositol Nervous System Health, 100 Veg Capsules",
+    "price": 70000,
+    "brand": "NOW Foods"
+  },
+  {
+    "name": "nutricost Choline Bitartrate 650mg, 240 Capsules",
+    "price": 100000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "naturebell Sunflower Lecithin 2,400 mg, 240 Softgels",
+    "price": 125000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "microingredients Vitamin B12 5,000 mcg natural methylcobalamin strawberry flavor, 240 Chewable Tablets",
+    "price": 125000,
+    "brand": "microingredients"
+  }
+]

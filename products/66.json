@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Doctor's Best MSM Powder, Unflavored, 8.8 oz (250g) Dietary Supplement",
+    "price": 75000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "Nutricost MSM Powder, Unflavored, 17.9 oz (500g) Dietary Supplement",
+    "price": 95000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "Doctor's Best MSM 1500 mg, 120 Tablets Dietary Supplement",
+    "price": 75000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "Naturebell Advanced Glucosamine Chondroitin & MSM, 240 Capsules Dietary Supplement",
+    "price": 85000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "Microingredients Glucosamine Chondroitin MSM & Turmeric, 4,000 mg per serving, 300 Bisected Tablets Dietary Supplement",
+    "price": 120000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "Doctor's Best Glucosamine Chondroitin MSM, 120 Veggie Capsules Dietary Supplement",
+    "price": 85000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "Doctor's Best Glucosamine Chondroitin MSM, 360 Veggie Capsules Dietary Supplement",
+    "price": 190000,
+    "brand": "Doctor's Best"
+  }
+]

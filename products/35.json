@@ -1,0 +1,47 @@
+[
+  {
+    "name": "nutricost Vitamin C with Zinc, 1,000MG 45MG 120 Servings, 240 CAPSULES DIETARY SUPPLEMENT",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "nutricost Vitamin C with Rose Hips, 1,000MG 240 Capsules 240 Servings, 240 CAPSULES DIETARY SUPPLEMENT",
+    "price": 100000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "NOW Foods C-1000, Immune System Support, Antioxidant & Collagen Support, With 100 mg of Bioflavonoids, 250 Veg Capsules, A Dietary Supplement Vegetarian/Vegan",
+    "price": 110000,
+    "brand": "NOW Foods"
+  },
+  {
+    "name": "microingredients pure vitamin C, 2,000 mg per serving, water and fat soluble, CLEAN INGREDIENTS ONLY, Dietary Supplement | 240 Vegetarian Capsules",
+    "price": 90000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients liposomal vitamin C, 2,500 mg per serving, highly bioavailable fat-soluble vitamin C, Dietary Supplement | 240 Vegetarian Capsules",
+    "price": 100000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "naturebell liposomal vitamin C, 2,000 mg per serving, fat-soluble vitamin C, high absorption, 240 Capsules Dietary Supplement",
+    "price": 120000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "NutriBiotic IMMUNITY VITAMIN C 1000 MG CAPSULES, ANTIOXIDANT & COLLAGEN SUPPORT PHARMACEUTICAL GRADE, GLUTEN FREE 250 CAPSULES, DIETARY SUPPLEMENT",
+    "price": 110000,
+    "brand": "NutriBiotic"
+  },
+  {
+    "name": "NutriBiotic IMMUNITY VITAMIN C 1000 MG CAPSULES, ANTIOXIDANT & COLLAGEN SUPPORT PHARMACEUTICAL GRADE, GLUTEN FREE 500 CAPSULES, DIETARY SUPPLEMENT",
+    "price": 170000,
+    "brand": "NutriBiotic"
+  },
+  {
+    "name": "Doctor's BEST Vitamin C Immune Support, 1000 mg - 360 Veggie Caps, Dietary Supplement",
+    "price": 180000,
+    "brand": "Doctor's BEST"
+  }
+]

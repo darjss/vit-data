@@ -1,0 +1,62 @@
+[
+  {
+    "name": "L-Ornithine as L-Ornithine HCl 500mg",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "L-Proline 1000mg",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "L-Lysine 1,000mg",
+    "price": 110000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "L-Tyrosine 500mg",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "L-Arginine 500mg Amino Acid",
+    "price": 95000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Double Strength L-Arginine 1000mg Amino Acid",
+    "price": 110000,
+    "brand": "NOW"
+  },
+  {
+    "name": "L-Theanine 200mg",
+    "price": 110000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "L-theanine 400 mg",
+    "price": 125000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "L-Glutamine 500mg Amino Acid",
+    "price": 70000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Pure L-Glutamine Powder",
+    "price": 90000,
+    "brand": "Doctor's BEST"
+  },
+  {
+    "name": "L-Glutamine 800mg",
+    "price": 100000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "Acetyl L-Carnitine 500mg",
+    "price": 95000,
+    "brand": "nutricost"
+  }
+]

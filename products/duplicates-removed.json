@@ -1,0 +1,667 @@
+[
+  {
+    "name": "Double Wood Supplements Magnesium Glycinate",
+    "price": 95000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "Double Wood Supplements MAG-8 Magnesium Complex",
+    "price": 110000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "Double Wood Supplements Quercetin with Bromelain",
+    "price": 130000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "Double Wood Supplements Lumbrokinase",
+    "price": 110000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "Double Wood Supplements TUDCA Tauroursodeoxycholic Acid",
+    "price": 125000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "Double Wood Supplements Serrapeptase",
+    "price": 110000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "Doctor's Best Glucosamine Chondroitin MSM 85k",
+    "price": 85000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "Double Strength L-Arginine 1000 mg",
+    "price": 110000,
+    "brand": "NOW"
+  },
+  {
+    "name": "nutricost L-Tyrosine 500mg 180 Capsules",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "nutricost L-Ornithine as L-Ornithine HCl 500mg 180 Capsules",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "naturebell TUDA 500",
+    "price": 100000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "naturebell nattokinase",
+    "price": 130000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "naturebell vaginal probiotics",
+    "price": 85000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "Carlson Liquid Super Daily D3+K2",
+    "price": 120000,
+    "brand": "Carlson"
+  },
+  {
+    "name": "NOW Beta - 1,3/1,6-D-Glucan 100 mg",
+    "price": 75000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Mary Ruth's Organic Ionic Zinc Organic Liquid Drops",
+    "price": 100000,
+    "brand": "Mary Ruth's"
+  },
+  {
+    "name": "Nutricost Taurine 1,000mg",
+    "price": 95000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "naturebell LIVER cleanse detox repair, milk thistle, dandelion root, artichoke, turmeric, burdock root and more, 240 capsules",
+    "price": 120000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "naturebell Vitamin B2 (Riboflavin) 400 mg, 240 Capsules",
+    "price": 110000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "nutricost Niacinamide Vitamin B3 500 mg, 240 Capsules",
+    "price": 85000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "nutricost P-5-P (Pyridoxal-5-Phosphate) 50mg, 240 Capsules",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "nutricost P-5-P (Pyridoxal-5-Phosphate) 100mg, 240 Capsules",
+    "price": 115000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "microingredients Biotin 5,000 mcg made with coconut oil, 365 Softgels",
+    "price": 95000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "NOW Foods Methyl Folate 1,000 mcg Co-Enzyme B Vitamin, 90 Tablets",
+    "price": 80000,
+    "brand": "NOW Foods"
+  },
+  {
+    "name": "microingredients Folic Acid with Coconut Oil 1,000 mcg, 500 Softgels",
+    "price": 100000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "nutricost Choline Bitartrate 650mg, 240 Capsules",
+    "price": 100000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "naturebell Sunflower Lecithin 2,400 mg, 240 Softgels",
+    "price": 125000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "MicroIngredients Vitamin D3 + K2 Gummies, 5,000 IU + 100 mcg, Sugar Free, Golden Passion Fruit, 120 Gummies",
+    "price": 110000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Magnesium Citrate, 400 mg, with Vitamin D3 & B6, 240 Capsules",
+    "price": 85000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Multi Vitamins, Two Daily, High Bioavailability, 180 Vegetarian Capsules",
+    "price": 100000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Multi Collagen Complex, For Women, Types I, II, III, V, X, with Biotin, Vitamin C & Hyaluronic Acid, 240 Capsules",
+    "price": 120000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients Turmeric Curcumin 95, 1,000 mg, 95% Curcuminoids, Highly Bioavailable, MCT Oil, 120 Vegetarian Capsules",
+    "price": 130000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "MicroIngredients KSM-66 Ashwagandha Gummies, Sugar Free, Mango Passion Fruit, 120 Gummies",
+    "price": 115000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "L-Tyrosine 500mg",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "L-Arginine 500mg Amino Acid",
+    "price": 95000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Double Strength L-Arginine 1000mg Amino Acid",
+    "price": 110000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Pure L-Glutamine Powder",
+    "price": 90000,
+    "brand": "Doctor's BEST"
+  },
+  {
+    "name": "Acetyl L-Carnitine 500mg",
+    "price": 95000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "naturebell magnesium citrate 500 mg, 240 Capsules",
+    "price": 105000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "microingredients magnesium glycinate 500 mg of magnesium, 240 Capsules",
+    "price": 125000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "naturebell magnesium malate 1,500 mg, 240 Capsules",
+    "price": 100000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "naturebell triple complex magnesium glycinate + citrate + malate providing 300 mg of elemental magnesium, 240 Capsules",
+    "price": 130000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "microingredients pure triple magnesium complex 400 mg, 300 Capsules",
+    "price": 130000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Mary Ruth's Organic Ionic Zinc Liquid Drops",
+    "price": 100000,
+    "brand": "Mary Ruth's"
+  },
+  {
+    "name": "Uric Acid 1200 mg 100 Capsules",
+    "price": 100000,
+    "brand": "HERBAMAMA"
+  },
+  {
+    "name": "Enfamil D-VI-SOL Vitamin D Drops Strong Bones",
+    "price": 70000,
+    "brand": "Enfamil"
+  },
+  {
+    "name": "NOW Supplements Choline & Inositol, Nervous System Health, 100 Veg Capsules",
+    "price": 70000,
+    "brand": "NOW"
+  },
+  {
+    "name": "microingredients Myo & D-Chiro Inositol powder 40:1 natural ratio blend, 1 lb (454 g)",
+    "price": 145000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "nutricost Ashwagandha Root Extract 600MG, 120 Capsules",
+    "price": 85000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "naturebell Ashwagandha Root with Black Pepper Extract, 240 Capsules",
+    "price": 115000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "nutricost KSM-66 Ashwagandha Root Extract 600MG, 60 Capsules",
+    "price": 90000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "microingredients KSM-66 Ashwagandha Gummies, Mango Passion Fruit, 120 Gummies",
+    "price": 115000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "NOW Supplements Choline & Inositol with Nervous System Health Support, Cognitive and Brain Support*, 100 Veg Capsules",
+    "price": 70000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Nutricost Choline Bitartrate, 650mg, 240 Capsules",
+    "price": 100000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "California Gold Nutrition Bone Boost MBP Supports Bone Health Gluten Free GMOs Soy Dietary Supplement, 120 Tablets",
+    "price": 120000,
+    "brand": "California Gold Nutrition"
+  },
+  {
+    "name": "Zazzee Naturals Extra Strength Fenugreek 120 Vegan Capsules, 6000 mg Strength, 30:1 Extract",
+    "price": 135000,
+    "brand": "Zazzee Naturals"
+  },
+  {
+    "name": "microingredients vitamin d3+k2 gummies 5,000 iu +100 mcg per serving golden passion fruit flavored with other natural flavors Dietary Supplement 120 Gummies",
+    "price": 110000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients VITAMIN D3+K2 5,000 IU D3 + 100 mcg K2-MK7 made with coconut oil 2-in-1 formula 300 Softgels Dietary Supplement",
+    "price": 110000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients VITAMIN D3+K2 5,000 IU D3 + 100 mcg K2-MK7 made with coconut oil 2-in-1 fomula 300 Softgels Dietary Supplement",
+    "price": 125000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "MaryRuth's Organic Ionic Zinc Liquid Drops",
+    "price": 100000,
+    "brand": "MaryRuth's"
+  },
+  {
+    "name": "Nutricost Zinc Picolinate 50mg 240 Capsules",
+    "price": 95000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "microingredients vitamin d3 + k2 2-in-1 formula, 1,000 IU D3 + 25 MCG K2 MK-7, 240 Softgels Dietary Supplement",
+    "price": 100000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients VITAMIN D3 + K2 1,000 IU D3 + 25 mcg K2-MK7 ideal potency for kids & pregnant women, 300 Softgels Dietary Supplement",
+    "price": 115000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "NOW Supplements High Potency Vitamin D-3 10,000 IU Bone & Immune Health, Supports Healthy Teeth, Promotes Muscle Health, 240 Softgels",
+    "price": 90000,
+    "brand": "NOW"
+  },
+  {
+    "name": "microingredients Vitamin D3 & K2 10,000 IU + 200 mcg made with coconut oil, 300 Softgels Dietary Supplement",
+    "price": 125000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "naturebell Double Strength D3 + K2 10,000 IU per serving | 200 mcg per serving made with Duo-Ack in coconut oil, 2 in 1 formula, 240 Softgels Dietary Supplement",
+    "price": 130000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "microingredients pure vitamin C, 2,000 mg per serving, water and fat soluble, CLEAN INGREDIENTS ONLY, Dietary Supplement | 240 Vegetarian Capsules",
+    "price": 90000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients liposomal vitamin C, 2,500 mg per serving, highly bioavailable fat-soluble vitamin C, Dietary Supplement | 240 Vegetarian Capsules",
+    "price": 100000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "naturebell liposomal vitamin C, 2,000 mg per serving, fat-soluble vitamin C, high absorption, 240 Capsules Dietary Supplement",
+    "price": 120000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "NOW Foods Vitamin D-3, Max Potency, 50,000 IU, Bone & Immune Health, Supports Healthy Teeth, Promotes Muscle Health, 50 Softgels, A Dietary Supplement",
+    "price": 75000,
+    "brand": "NOW Foods"
+  },
+  {
+    "name": "Microingredients Vitamin D3 50,000 IU + K2-MK7 200 mcg, One Pill One Week, Made with Coconut Oil, 240 Softgels (Family Pack) Dietary Supplement",
+    "price": 145000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "Naturebell Vitamin D3 50,000 IU + Vitamin K2 200 mcg, 1 Pill 1 Week, Made with Coconut Oil, 180 Softgels Dietary Supplement",
+    "price": 135000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "Natural Factors DGL Deglycyrrhizinated Licorice Root Extract 180 Chewable Tablets",
+    "price": 125000,
+    "brand": "Natural Factors"
+  },
+  {
+    "name": "Nutricost Pterostilbene 100mg 120 Capsules 120 Servings",
+    "price": 110000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "RENUE BY SCIENCE LIPO NR Nicotinamide Riboside Powdered Liposomes 90 Vegetarian Capsules",
+    "price": 290000,
+    "brand": "Renue By Science"
+  },
+  {
+    "name": "DETOXADINE Nascent Iodine 1 FL OZ",
+    "price": 140000,
+    "brand": "DETOXADINE"
+  },
+  {
+    "name": "AKKERMANSIA",
+    "price": 150000,
+    "brand": "CODEAGE"
+  },
+  {
+    "name": "LEAKY GUT FORMULA.",
+    "price": 150000,
+    "brand": "CODEAGE"
+  },
+  {
+    "name": "Physician's Choice 60 BILLION PROBIOTIC",
+    "price": 175000,
+    "brand": "Physician's Choice"
+  },
+  {
+    "name": "Pure Vitamin C Powder Immune Support",
+    "price": 100000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "LIFE EXTENSION TMG 500 mg, 60 Liquid Vegetarian Capsules",
+    "price": 60000,
+    "brand": "Life Extension"
+  },
+  {
+    "name": "LIFE EXTENSION High Potency Optimized Folate L-Methylfolate 8500 mcg DFE, 30 Vegetarian Tablets",
+    "price": 85000,
+    "brand": "Life Extension"
+  },
+  {
+    "name": "Nutricost Niacinamide Vitamin B3 500mg 240 Capsules",
+    "price": 85000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "Nutricost Niacin Vitamin B3 500mg 240 Capsules",
+    "price": 90000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "MicroIngredients Niacinamide (Vitamin B3) Flush-Free 1,000 mg Per Serving 400 Capsules Dietary Supplement",
+    "price": 110000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "Nutricost L-Glutamine 800mg, 180 Capsules",
+    "price": 100000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "Now Foods Chewable C-500, Immune System Support, Antioxidant & Collagen Support, 100 Tablets, Orange Flavor",
+    "price": 75000,
+    "brand": "Now Foods"
+  },
+  {
+    "name": "Now Foods Chewable C-500, Immune System Support, Antioxidant & Collagen Support, 100 Tablets, Cherry Flavor",
+    "price": 75000,
+    "brand": "Now Foods"
+  },
+  {
+    "name": "nutricost Vitamin B12 Methylcobalamin 5,000MCG 240 Capsules Dietary Supplement",
+    "price": 120000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "microingredients Vitamin B12 5,000 MCG Methylcobalamin natural strawberry flavor chewable tablet 240 Tablets Dietary Supplement",
+    "price": 130000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "NOW Foods Ubiquinol 100 mg Cardiovascular Health Active Form of CoQ10 Highly Bioavailable 120 Softgels",
+    "price": 200000,
+    "brand": "NOW Foods"
+  },
+  {
+    "name": "HERBAMAMA Sea Moss gummies, 90 gummies",
+    "price": 80000,
+    "brand": "HERBAMAMA"
+  },
+  {
+    "name": "HERBAMAMA Sea Moss Bladderwrack 1600 mg 100 Capsules THYROID SUPPORT",
+    "price": 100000,
+    "brand": "HERBAMAMA"
+  },
+  {
+    "name": "naturebell 3-in-1 sea moss 3,000 mg per serving made with organic Irish sea moss bladderwrack burdock root, 240 Vegetarian Capsules",
+    "price": 110000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "nutricost kids elderberry elderberry gummies with vitamin C & zinc, 1200 elderberry flavored gummies",
+    "price": 90000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "Bio Vitalica SEA MOSS & ELDERBERRY Premium Gummies Zinc + Vitamin C, D Burdock and Bladderwrack",
+    "price": 90000,
+    "brand": "Bio Vitalica"
+  },
+  {
+    "name": "MaryRuth's ORGANIC ELDERBERRY LIQUID DROPS HERBALS Blueberry + Raspberry",
+    "price": 100000,
+    "brand": "MaryRuth's"
+  },
+  {
+    "name": "Beworths ELDERBERRY SEA MOSS GUMMIES",
+    "price": 90000,
+    "brand": "Beworths"
+  },
+  {
+    "name": "NOW Supplements Selenium, 200 mcg, Essential Mineral, Yeast Free, 180 Veg Capsules",
+    "price": 70000,
+    "brand": "NOW"
+  },
+  {
+    "name": "DEAL SUPPLEMENT Zinc Selenium with Copper 50mg, 240 Capsules",
+    "price": 110000,
+    "brand": "DEAL SUPPLEMENT"
+  },
+  {
+    "name": "microingredients omega-3 fish oil triple strength 4,200 mg per serving 1,200 mg EPA + 900 mg DHA lemon flavor burpless 240 Softgels Dietary Supplement",
+    "price": 145000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Doctor's Best Pure Collagen Types 1 and 3 Powder",
+    "price": 80000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "microingredients Multi Collagen Peptides 40 packets",
+    "price": 175000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients vitamin d3 + k2 2-in-1 formula 2,000 IU D3 + 50 MCG K2 MK-7, 300 Softgels Dietary Supplement",
+    "price": 120000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Certified Organic Inulin Prebiotic Pure Powder Intestinal Support Nourishes Friendly Bacteria Very Low Glycemic Index",
+    "price": 70000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Betaine HCl + Pepsin 790MG Per Serving 240 Capsules 240 Servings 240 CAPSULES DIETARY SUPPLEMENT",
+    "price": 85000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "DGL Deglycyrrhizinated LICORICE ROOT EXTRACT 180 Chewable Tablets PROTECTS STOMACH LINING & INTESTINAL WALL",
+    "price": 125000,
+    "brand": "natural Factors"
+  },
+  {
+    "name": "Microingredients Vitamin 1,000 IU Softgel, GMO Free, Gluten Free, Dairy Free, 240 Softgels Dietary Supplement",
+    "price": 125000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "Naturebell Vitamin E 1,000 IU per serving, Essential Vitamin, Antioxidant Protection, 300 Softgels, Dietary Supplement",
+    "price": 135000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "hair, skin & nails argan oil hyaluronic acid collagen keratin biotin made with MCT oil",
+    "price": 110000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Naturebell Advanced Glucosamine Chondroitin & MSM, 240 Capsules Dietary Supplement",
+    "price": 85000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "nutricost ginkgo biloba 120mg 240 capsules dietary supplement",
+    "price": 90000,
+    "brand": "nutricost"
+  },
+  {
+    "name": "naturebell ginkgo biloba 2-in-1 formula with panax ginseng 6,000 mg per serving herbal equivalent 300 capsules dietary supplement",
+    "price": 105000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "MicroIngredients Multi Vitamins Two Daily High Bioavailability Dietary Supplement 180 Vegetarian Capsules",
+    "price": 100000,
+    "brand": "MicroIngredients"
+  },
+  {
+    "name": "NaturesPlus Animal Parade Gold Multivitamin Children's Chewable Supplement Cherry, Grape & Orange Flavors Sugar Free Assorted 120 Animal-Shaped Tablets",
+    "price": 135000,
+    "brand": "NaturesPlus"
+  },
+  {
+    "name": "Naturebell Methylated Multivitamin Advanced with NAD, NAC, CoQ10, D3 & K2, Resveratrol, Highly Bioavailable 240 Capsules Dietary Supplement",
+    "price": 120000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "LIFE EXTENSION Optimized Folate L-Methylfolate 1700 mcg DFE, 100 Vegetarian Tablets",
+    "price": 80000,
+    "brand": "LIFE EXTENSION"
+  },
+  {
+    "name": "LIFE EXTENSION High Potency Optimized Folate L-Methylfolate 8500 mcg DFE, 30 Vegetarian Tablets",
+    "price": 85000,
+    "brand": "LIFE EXTENSION"
+  },
+  {
+    "name": "microingredients Folic Acid with Coconut Oil, 1,000 mcg, 500 Softgels Dietary Supplement",
+    "price": 100000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Microingredients L-theanine 400mg",
+    "price": 125000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "NOW Beta - 1,3 / 1,6-D-Glucan 100 mg Immune Support",
+    "price": 75000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Naturebell Creatine Monohydrate",
+    "price": 130000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "Microingredients Organic Spirulina Chlorella",
+    "price": 140000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "Healths Harmony Adrenal System Support",
+    "price": 110000,
+    "brand": "Healths Harmony"
+  },
+  {
+    "name": "Healths Harmony Thyroid Support",
+    "price": 130000,
+    "brand": "Healths Harmony"
+  },
+  {
+    "name": "naturebell magnesium malate 1,500 mg per serving, 240 capsules",
+    "price": 100000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "Double Wood Supplements Magnesium Malate 1500 mg per serving, Bioavailable form of Magnesium, 420 Capsules",
+    "price": 130000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "naturebell triple complex magnesium glycinate + citrate + malate providing 300 mg of elemental magnesium 240 Capsules",
+    "price": 130000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "Double Wood Supplements MAG-8 MAGNESIUM COMPLEX 2300 mg per serving Contains 8 Different Forms of Magnesium 180 Capsules",
+    "price": 110000,
+    "brand": "Double Wood Supplements"
+  },
+  {
+    "name": "microingredients pure triple magnesium complex glycinate + malate + taurate 400 mg per serving enhanced with fat-soluble vitamin C 300 Capsules",
+    "price": 130000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Naturebell Potassium Citrate, 99mg, 500 Capsules",
+    "price": 95000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "Nutricost NAC, Vegan N-Acetyl L-Cysteine, 600mg, 180 Capsules, Dietary Supplement",
+    "price": 100000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "NOW NAC, 1000 mg, Free Radical Protection, Immune System Support, Supports Liver Health, 120 Tablets, Dietary Supplement, Vegetarian/Vegan",
+    "price": 120000,
+    "brand": "NOW"
+  }
+]

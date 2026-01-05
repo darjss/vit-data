@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Immortal Herbs Lycopene 60mg",
+    "price": 125000,
+    "brand": "Immortal Herbs"
+  },
+  {
+    "name": "Silica 135k",
+    "price": 135000,
+    "brand": "Zemvelo"
+  },
+  {
+    "name": "Culturelle Kids Probiotics",
+    "price": 170000,
+    "brand": "Culturelle"
+  },
+  {
+    "name": "Zazzee Organic Bilberry 120 Capsules",
+    "price": 130000,
+    "brand": "Zazzee"
+  },
+  {
+    "name": "Microingredients L-theanine 400mg",
+    "price": 125000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "NOW Beta - 1,3 / 1,6-D-Glucan 100 mg Immune Support",
+    "price": 75000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Microingredients Organic Matcha Green Tea",
+    "price": 220000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "Naturebell Creatine Monohydrate",
+    "price": 130000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "Microingredients Organic Spirulina Chlorella",
+    "price": 140000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "Nutricost Bromelain",
+    "price": 95000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "New Age Areds 2 Eye Health",
+    "price": 110000,
+    "brand": "New Age"
+  },
+  {
+    "name": "Healths Harmony Adrenal System Support",
+    "price": 110000,
+    "brand": "Healths Harmony"
+  },
+  {
+    "name": "Healths Harmony Thyroid Support",
+    "price": 130000,
+    "brand": "Healths Harmony"
+  },
+  {
+    "name": "SuperSmart Lactobacillus Rhamnosus GG",
+    "price": 110000,
+    "brand": "SuperSmart"
+  },
+  {
+    "name": "SuperSmart Lactobacillus Reuteri",
+    "price": 90000,
+    "brand": "SuperSmart"
+  }
+]

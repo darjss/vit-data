@@ -1,0 +1,22 @@
+[
+  {
+    "name": "NOW Supplements Selenium, 200 mcg, Essential Mineral, Yeast Free, 180 Veg Capsules",
+    "price": 70000,
+    "brand": "NOW"
+  },
+  {
+    "name": "Nutricost Selenium 200mcg, 240 Count, 240 Capsules",
+    "price": 85000,
+    "brand": "Nutricost"
+  },
+  {
+    "name": "Microingredients Selenium (L-Selenomethionine) 200 mcg, Highly Bioavailable, Made with Coconut Oil, 500 Softgels",
+    "price": 110000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "DEAL SUPPLEMENT Zinc Selenium with Copper 50mg, 240 Capsules",
+    "price": 110000,
+    "brand": "DEAL SUPPLEMENT"
+  }
+]

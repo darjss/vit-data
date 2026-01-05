@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Jarrow Formulas Type II Collagen Complex",
+    "price": 100000,
+    "brand": "Jarrow Formulas"
+  },
+  {
+    "name": "microingredients Multi Collagen Complex",
+    "price": 120000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "Doctor's Best Pure Collagen Types 1 and 3 Powder",
+    "price": 80000,
+    "brand": "Doctor's Best"
+  },
+  {
+    "name": "naturebell Multi Collagen Protein",
+    "price": 160000,
+    "brand": "naturebell"
+  },
+  {
+    "name": "ORGANIKA ENHANCED COLLAGEN™",
+    "price": 190000,
+    "brand": "ORGANIKA"
+  },
+  {
+    "name": "microingredients Multi Collagen Peptides 40 packets",
+    "price": 175000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "microingredients Multi Collagen Peptides",
+    "price": 200000,
+    "brand": "microingredients"
+  },
+  {
+    "name": "FURTHER FOOD Grass-fed Collagen Peptides",
+    "price": 220000,
+    "brand": "FURTHER FOOD"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Carlyle Oil of Oregano 4000mg 150 Softgels",
+    "price": 75000,
+    "brand": "Carlyle"
+  },
+  {
+    "name": "Naturebell Oregano Oil 7,500mg per serving with black seed oil 360 Softgels",
+    "price": 145000,
+    "brand": "Naturebell"
+  },
+  {
+    "name": "Microingredients Oil of Oregano 6,000mg per serving with black seed oil 300 Softgels",
+    "price": 150000,
+    "brand": "Microingredients"
+  },
+  {
+    "name": "Jarrow Formulas Mastic Gum Gastric Health 1000mg 60 Veggie Capsules",
+    "price": 100000,
+    "brand": "Jarrow Formulas"
+  },
+  {
+    "name": "Jarrow Formulas Mastic Gum Gastric Health 1000mg 120 Veggie Capsules",
+    "price": 200000,
+    "brand": "Jarrow Formulas"
+  },
+  {
+    "name": "Natural Factors DGL Deglycyrrhizinated Licorice Root Extract 180 Chewable Tablets",
+    "price": 125000,
+    "brand": "Natural Factors"
+  }
+]
